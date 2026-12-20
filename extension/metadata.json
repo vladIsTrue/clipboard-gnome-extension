@@ -1,0 +1,8 @@
+{
+  "uuid": "clipboard-ribbon@local",
+  "name": "clipboard",
+  "description": "Open the last 20 clipboard items with Ctrl+Alt+V and press Enter to paste.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.clipboard-ribbon",
+  "version": 4
+}

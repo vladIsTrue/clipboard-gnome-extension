@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.clipboard-ribbon"
+          path="/org/gnome/shell/extensions/clipboard-ribbon/">
+    <key name="toggle-history" type="as">
+      <default>['&lt;Ctrl&gt;&lt;Alt&gt;v']</default>
+      <summary>Show or hide clipboard history</summary>
+    </key>
+  </schema>
+</schemalist>

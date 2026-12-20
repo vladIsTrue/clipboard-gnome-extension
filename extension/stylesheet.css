@@ -1,0 +1,72 @@
+.cr-panel {
+    background-color: rgba(248, 248, 248, 0.72);
+    color: #242424;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+    padding: 10px;
+}
+
+.cr-panel.cr-dark {
+    background-color: rgba(32, 32, 32, 0.72);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.18);
+}
+
+.cr-list {
+    padding: 1px 5px 1px 1px;
+    spacing: 8px;
+}
+
+.cr-card {
+    background-color: rgba(255, 255, 255, 0.46);
+    border-radius: 10px;
+    padding: 4px;
+    spacing: 4px;
+}
+
+.cr-dark .cr-card {
+    background-color: rgba(0, 0, 0, 0.24);
+}
+
+.cr-copy-button,
+.cr-icon-button {
+    border: 1px solid transparent;
+    border-radius: 7px;
+    padding: 7px;
+}
+
+.cr-copy-button:hover,
+.cr-icon-button:hover {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+
+.cr-copy-button:focus,
+.cr-icon-button:focus {
+    background-color: rgba(0, 0, 0, 0.12);
+    border-color: rgba(0, 0, 0, 0.38);
+}
+
+.cr-dark .cr-copy-button:hover,
+.cr-dark .cr-icon-button:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.cr-dark .cr-copy-button:focus,
+.cr-dark .cr-icon-button:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.48);
+}
+
+.cr-card-body {
+    spacing: 6px;
+}
+
+.cr-detail {
+    font-size: 11pt;
+    max-height: 60px;
+}
+
+.cr-empty {
+    padding: 24px 8px;
+}
