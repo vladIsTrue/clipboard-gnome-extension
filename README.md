@@ -2,6 +2,8 @@
 
 A clipboard history extension for GNOME Shell 46. Press **Ctrl+Alt+V**, pick a previous copy, and press **Enter** to paste it into the window you were using.
 
+![Clipboard history on GNOME in dark mode, with an image, a link, and text previews](docs/clipboard-history.png)
+
 ## Usage
 
 | Action | Shortcut or control |
@@ -52,3 +54,7 @@ The archive contains a native module for the build machine's architecture. To re
 The extension keeps the latest **20 items** across sessions. It stores the formats supplied by the source application, including rich text, image data, and application-specific formats. If a file manager copies a file or folder by path, the original needs to remain available for pasting.
 
 History is stored locally in `$XDG_DATA_HOME/clipboard-ribbon` (defaults to `~/.local/share/clipboard-ribbon`). The history directory remains on disk after uninstalling the extension.
+
+## License
+
+[MIT](LICENSE)
